@@ -38,7 +38,9 @@ All you have to do to start annotating is type:
 `plot.new()`          
 `bedpe_to_rectangles_byChromosome(bedpefile,chromosome,start,end,wsize,outdir,outpref)` 
 
-You will be shown a picture of an interaction matrix, with red meaning high interaction frequency and blue meaning low interaction frequency. Every time you see a new picture you need to:
+You will be shown a picture of an interaction matrix, with red meaning high interaction frequency and blue meaning low interaction frequency. 
+
+Every time you see a new picture you need to:
 
 1) Click on the bottom left corner (marked by lines), then click on the top right corner. This tells the program how to convert from pixels to genomic coordinates. 
 
