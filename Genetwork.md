@@ -2,6 +2,8 @@
 
 **Genetwork** is an R package that shows the user genome 3D data, and allows the user to manually annotate these data. The program will show the user successive images of 3D data across the genome, and the user will manualy click on genomic coordinates (for instance delimiting interactions, loops, domains). This manual annotation will be stored as a bedpe file.
 
+![](https://github.com/oursu/Genetwork/blob/master/img.png)
+
 **DOWNLOAD**
 
 `git clone https://github.com/oursu/Genetwork`
@@ -38,9 +40,7 @@ All you have to do to start annotating is type:
 `plot.new()`          
 `bedpe_to_rectangles_byChromosome(bedpefile,chromosome,start,end,wsize,outdir,outpref)` 
 
-You will be shown a picture of an interaction matrix, with red meaning high interaction frequency and blue meaning low interaction frequency. 
-
-![](https://github.com/oursu/Genetwork/blob/master/img.png)
+You will be shown a picture of an interaction matrix, with red meaning high interaction frequency and blue meaning low interaction frequency (see image above). 
 
 Every time you see a new picture you need to:
 
