@@ -1,6 +1,10 @@
-DOWNLOAD
+**DOWNLOAD**
 
 `git clone https://github.com/oursu/Genetwork`
+
+**INSTALLATION**
+
+You need your R to have: `ggplot2`, and `gridExtra`. If your base installation does not have these, you can install them in your own library (through `install.packages("ggplot2",lib=<your library>)`) and then set your environmental variable `R_LIBS` to point to this.
 
 
 
