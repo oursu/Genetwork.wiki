@@ -21,7 +21,7 @@ Once in Rstudio, click in the bottom right corner on Packages -> install -> Inst
 I have already created files for you to annotate. All you have to do is type:
 
 `require(Genetwork)`       
-`bedpefile='/srv/scratch/oursu/3Dgenome/results/processed_data/HiC/counts/intra/GM12878_combined/5kb/chr21/windowData/wWINDOW/chr21_5kb.RAWobserved.norm_SQRTVC.obsOverExp_SQRTVCexpected.wMINI.gz'        
+`bedpefile='/srv/scratch/oursu/3Dgenome/results/processed_data/HiC/counts/intra/GM12878_combined/5kb/chr21/windowData/wWINDOW/chr21_5kb.RAWobserved.norm_SQRTVC.obsOverExp_SQRTVCexpected.wMINI.gz'`        
 `chromosome="chr21"`      
 `start=30000000`       
 `end=38000000`      
