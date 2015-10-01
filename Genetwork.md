@@ -24,7 +24,7 @@ Once in Rstudio, click in the bottom right corner on Packages -> install -> Inst
 
 I have already created files for you to annotate. The first example is GM12878, chr21.
 
-All you have to do to start annotating loops is type:
+All you have to do to start annotating is type:
 
 `require(Genetwork)`       
 `bedpefile='/srv/scratch/oursu/3Dgenome/results/processed_data/HiC/counts/intra/GM12878_combined/5kb/chr21/windowData/wWINDOW/chr21_5kb.RAWobserved.norm_SQRTVC.obsOverExp_SQRTVCexpected.wMINI.gz'`        
