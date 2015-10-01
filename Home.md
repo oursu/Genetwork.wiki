@@ -18,7 +18,9 @@ Once in Rstudio, click in the bottom right corner on Packages -> install -> Inst
 
 **PLAYING THE GAME (QUICK START)**
 
-I have already created files for you to annotate. All you have to do is type:
+I have already created files for you to annotate. The first example is GM12878, chr21.
+
+All you have to do to start annotating loops is type:
 
 `require(Genetwork)`       
 `bedpefile='/srv/scratch/oursu/3Dgenome/results/processed_data/HiC/counts/intra/GM12878_combined/5kb/chr21/windowData/wWINDOW/chr21_5kb.RAWobserved.norm_SQRTVC.obsOverExp_SQRTVCexpected.wMINI.gz'`        
@@ -28,5 +30,11 @@ I have already created files for you to annotate. All you have to do is type:
 `wsize=1000000`     
 `outdir=<output directory>`       
 `outpref=<output prefix>`      
-`bedpe_to_rectangles_byChromosome(bedpefile,chromosome,start,end,wsize,outdir,outpref)`     
+`bedpe_to_rectangles_byChromosome(bedpefile,chromosome,start,end,wsize,outdir,outpref)` 
+
+You will be shown a picture of an interaction matrix. Every time you see a new picture you need to:
+1) Click on the bottom left corner (marked by lines), then clik on the top right corner. This tells the program how to convert from pixels to genomic coordinates. 
+2) Annotate interactions, domains, etc. The program assumes that for every interaction (which you can think of as a rectangle in the matrix), you will first click the bottom left corner and then the top right corner.
+
+Once you are done, you should see bedpe files created with the annotations you have just made, in the output directory you have specified.    
 `
