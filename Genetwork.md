@@ -2,7 +2,7 @@ Contact: oursu@stanford.edu
 
 **SUMMARY**
 
-**Genetwork** is an R package that shows the user genome 3D data, and allows the user to manually annotate these data. The program will show the user successive images of 3D data across the genome, and the user will manualy click on genomic coordinates (for instance delimiting interactions, loops, domains). This manual annotation will be stored as a bedpe file.
+**Genetwork** is an R package that shows you genome 3D data, and allows you to manually annotate these data. What a dream come true! The program will show you successive images of 3D data across the genome, and you will manualy click on genomic coordinates (for instance delimiting interactions, loops, domains). This manual annotation will be stored as a bedpe file that you can later use and analyze.
 
 ![](https://github.com/oursu/Genetwork/blob/master/img.png)
 
