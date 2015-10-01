@@ -16,7 +16,15 @@ Now, to use the package you will need Rstudio. On nandi, you can access it by ty
 
 Once in Rstudio, click in the bottom right corner on Packages -> install -> Install from: Package archive. Add the path to `Genetwork/Genetwork_0.0.0.9000.tar.gz` and click Install.
 
-**PLAYING THE GAME**
+**PLAYING THE GAME (QUICK START)**
 
-Install the package by typing:
+I have already created files for you to annotate. All you have to do is type:
+
+`require(Genetwork)`       
+`bedpefile='/srv/scratch/oursu/3Dgenome/results/processed_data/HiC/counts/intra/GM12878_combined/5kb/chr21/windowData/wWINDOW/chr21_5kb.RAWobserved.norm_SQRTVC.obsOverExp_SQRTVCexpected.wMINI.gz'        
+`chromosome="chr21"`      
+`start=30000000`       
+`end=38000000`      
+`wsize=1000000`      
+`bedpe_to_rectangles_byChromosome(bedpefile,chromosome,start,end,wsize)`     
 `
