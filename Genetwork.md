@@ -24,7 +24,7 @@ Now, to use the package you will need Rstudio. On nandi, you can access it by ty
 
 Once in Rstudio, click in the bottom right corner on Packages -> install -> Install from: Package archive. Add the path to `Genetwork/Genetwork_0.0.0.9000.tar.gz` and click Install.
 
-**PLAYING THE GAME (QUICK START)**
+**QUICK START**
 
 I have already created files for you to annotate. The first example is GM12878, chr21.
 
