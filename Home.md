@@ -25,6 +25,8 @@ I have already created files for you to annotate. All you have to do is type:
 `chromosome="chr21"`      
 `start=30000000`       
 `end=38000000`      
-`wsize=1000000`      
-`bedpe_to_rectangles_byChromosome(bedpefile,chromosome,start,end,wsize)`     
+`wsize=1000000`     
+`outdir=<output directory>`       
+`outpref=<output prefix>`      
+`bedpe_to_rectangles_byChromosome(bedpefile,chromosome,start,end,wsize,outdir,outpref)`     
 `
