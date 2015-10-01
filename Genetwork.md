@@ -50,7 +50,7 @@ Every time you see a new picture you need to:
 
 2) Annotate interactions, domains, etc. The program assumes that for every interaction (which you can think of as a rectangle in the matrix), you will first click the bottom left corner and then the top right corner.
 
-3) Once you are done with an image, click on the top left of the plot on the button entitled "Finish", to move on to the next image.
+3) Once you are done with an image, click on the top right of the plot on the button entitled "Finish", to move on to the next image.
 
 Once you are done, you should see bedpe files created with the annotations you have just made, in the output directory you have specified.    
 `
