@@ -29,7 +29,9 @@ All you have to do to start annotating loops is type:
 `end=38000000`      
 `wsize=1000000`     
 `outdir=<output directory>`       
-`outpref=<output prefix>`      
+`outpref=<output prefix>`     
+`dev.off()`     
+`plot.new()`          
 `bedpe_to_rectangles_byChromosome(bedpefile,chromosome,start,end,wsize,outdir,outpref)` 
 
 You will be shown a picture of an interaction matrix. Every time you see a new picture you need to:
