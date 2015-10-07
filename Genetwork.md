@@ -30,9 +30,9 @@ I have already created files for you to annotate. The first example is GM12878, 
 
 All you have to do to start annotating is type:
 
-`require(Genetwork)`       
-`bedpefile='/srv/scratch/oursu/3Dgenome/results/processed_data/HiC/counts/intra/GM12878_combined/5kb/chr21/windowData/wWINDOW/chr21_5kb.RAWobserved.norm_SQRTVC.obsOverExp_SQRTVCexpected.wMINI.gz'`        
-`chromosome="chr21"`      
+`require(Genetwork)`    
+`chromosome="chr21"`   
+`bedpefile=paste('/srv/scratch/oursu/3Dgenome/results/processed_data/HiC/counts/intra/GM12878_combined/5kb/',chromosome,'/windowData/wWINDOW/',chromosome,'_5kb.RAWobserved.norm_SQRTVC.obsOverExp_SQRTVCexpected.wMINI.gz',sep='')`              
 `start=30000000`       
 `end=38000000`      
 `wsize=1000000`     
