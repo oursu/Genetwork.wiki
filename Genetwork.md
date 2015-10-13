@@ -37,7 +37,7 @@ All you have to do to start annotating is type:
 `end=40000000`      
 `wsize=10000000`     
 `outdir=<output directory>`       
-`outpref=basename(bedpefile)`     
+`outpref="Loops"` (whatever you want to annotate - this serves only for your personal understanding)     
 `dev.off()`     
 `plot.new()`          
 `bedpe_to_rectangles_byChromosome(bedpefile,chromosome,start,end,wsize,outdir,outpref)` 
