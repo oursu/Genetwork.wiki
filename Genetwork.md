@@ -32,10 +32,10 @@ All you have to do to start annotating is type:
 
 `require(Genetwork)`    
 `chromosome="chr21"`   
-`bedpefile=paste('/srv/scratch/oursu/3Dgenome/results/processed_data/HiC/counts/intra/GM12878_combined/5kb/',chromosome,'/windowData/wWINDOW/',chromosome,'_5kb.RAWobserved.norm_SQRTVC.obsOverExp_SQRTVCexpected.wMINI.gz',sep='')`              
-`start=30000000`       
-`end=38000000`      
-`wsize=1000000`     
+`bedpefile=paste('/srv/scratch/oursu/3Dgenome/results/Genetwork_analysis/HiC/counts/intra/5kb/',chromosome,'/windowData/wWINDOW/',chromosome,'_5kb.RAWobserved.norm_SQRTVC.obsOverExp_SQRTVCexpected.wMINI.gz',sep='')`              
+`start=0`       
+`end=40000000`      
+`wsize=10000000`     
 `outdir=<output directory>`       
 `outpref=<output prefix>`     
 `dev.off()`     
