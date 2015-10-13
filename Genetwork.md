@@ -32,7 +32,7 @@ All you have to do to start annotating is type:
 
 `require(Genetwork)`    
 `chromosome="chr21"`   
-`bedpefile=paste('/srv/scratch/oursu/3Dgenome/results/Genetwork_analysis/HiC/counts/intra/5kb/',chromosome,'/windowData/wWINDOW/',chromosome,'_5kb.RAWobserved.norm_SQRTVC.obsOverExp_SQRTVCexpected.wMINI.gz',sep='')`              
+`bedpefile=paste('/srv/scratch/oursu/3Dgenome/results/Genetwork_analysis/HiC/counts/intra/5kb/',chromosome,'/wWINDOW/',chromosome,'_5kb.RAWobserved.norm_SQRTVC.obsOverExp_SQRTVCexpected.wWINDOW.wMINI.gz',sep='')`              
 `start=0`       
 `end=40000000`      
 `wsize=10000000`     
