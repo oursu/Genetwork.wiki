@@ -27,8 +27,11 @@ On nandi, you can access it by typing:
 `ssh -L localhost:8787:localhost:8787 <SUNETID>@nandi.stanford.edu`, and then going to the internet to the URL `localhost:8787`.
 
 **Corn**
+
 On corn, you can do the following:
-`ssh -X <SUNETID>@corn.stanford.edu`, which will allow you to login and have X forwarding, which Rstudio needs. Then, load Rstudio: 
+`ssh -X <SUNETID>@corn.stanford.edu`, which will allow you to login and have X forwarding, which Rstudio needs.
+Then, load Rstudio: 
+
 `module load R/3.1.2`
 
 `module load rstudio/0.98.953`
