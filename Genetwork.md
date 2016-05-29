@@ -18,9 +18,23 @@ You need your R to have: `ggplot2`, and `gridExtra`. If your base installation d
 
 **Installing the package**
 
-Now, to use the package you will need Rstudio. On nandi, you can access it by typing: 
+Now, to use the package you will need Rstudio. See below for how to run Rstudio depengin on your cluster.
+
+**Nandi**
+
+On nandi, you can access it by typing: 
 
 `ssh -L localhost:8787:localhost:8787 <SUNETID>@nandi.stanford.edu`, and then going to the internet to the URL `localhost:8787`.
+
+**Corn**
+On corn, you can do the following:
+`ssh -X <SUNETID>@corn.stanford.edu`, which will allow you to login and have X forwarding, which Rstudio needs. Then, load Rstudio: 
+`module load R/3.1.2`
+
+`module load rstudio/0.98.953`
+
+Run Rstudio as:
+`rstudio` which will open up an Rstudio session.
 
 Once in Rstudio, click in the bottom right corner on Packages -> install -> Install from: Package archive. Add the path to `Genetwork/Genetwork_0.0.0.9000.tar.gz` and click Install.
 
